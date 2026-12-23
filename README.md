@@ -1,59 +1,115 @@
+<div align="center">
 
-<b> Olá, meu nome é Jadson!</b>👨‍💻
+# 👋 Olá, eu sou o Jadson Cerqueira
 
-<p>Sou Desenvolvedor Web Full-Stack</p>
+### Desenvolvedor Full Stack • Especialista em Desenvolvimento com IA • Estudante de Engenharia de Software
 
-<table>
-<tr><td>
+Construo sistemas web escaláveis, APIs de alta performance e soluções impulsionadas por **Inteligência Artificial** — combinando fundamentos sólidos de Engenharia de Software com produtividade moderna para transformar problemas complexos em software pronto para produção.
 
-  <a href="https://github.com/anuraghazra/github-readme-stats" rel="noopener noreferrer" target="_blank">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=jadsoncerqueira&show_icons=true&theme=blue-green" />
-  </a>
+<br/>
 
-</td><td>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jadsoncerqueira/)
+[![Email](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jadsoncerqueira97@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jadsoncerqueira)
 
-  <a href="https://github.com/anuraghazra/github-readme-stats" rel="noopener noreferrer" target="_blank" target="_blank">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jadsoncerqueira&layout=compact&theme=blue-green" />
-  </a>
+</div>
 
-</td></tr>
-</table>
-</br>
+---
 
-Minhas habilidades
+## 👨‍💻 Sobre Mim
 
-Linguagens & Scripts:
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-<img src="https://img.shields.io/badge/json-5E5C5C?style=for-the-badge&logo=json&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" />
+Sou **estudante de Engenharia de Software**, **Desenvolvedor Full Stack** e **especialista em desenvolvimento com Inteligência Artificial**. Atuo no desenho e construção de aplicações completas — do banco de dados e arquitetura de APIs até interfaces modernas e deploy em produção com Docker e Nginx.
 
-Frameworks & Bibliotecas:
-<img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />	<img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=whitehttps://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> 
-<img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white" /> 
-<img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" />
+Tenho experiência prática desenvolvendo sistemas críticos voltados a problemas reais de negócio, incluindo:
 
-Design:
-<img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=black" />
+- 🏥 **HealthTech & Saúde Suplementar:** motores de busca de alta performance sobre bases regulatórias com mais de **1,44 milhão de registros (TUSS/ANS)**, sistemas de faturamento hospitalar e plataformas de gestão financeira médica.
+- 🏭 **Sistemas Corporativos & Indústria:** aplicações web para inspeção industrial, gestão operacional e automação de processos.
+- 🤖 **Engenharia Assistida por IA (AI-Driven Development):** domínio de fluxos com agentes de IA, integração de LLMs/APIs de IA e automação inteligente — acelerando entregas sem abrir mão de arquitetura limpa, segurança, testes e manutenibilidade.
 
-Database:
- <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
- <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+---
 
-Telecon:
-<img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white" />
-<img src="https://img.shields.io/badge/Zoom-2D8CFF?style=for-the-badge&logo=zoom&logoColor=white" />
-<img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" />
-<img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />
+## 🤝 Para Recrutadores & Parcerias
 
-IDE:
-<img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
+| Frente | Como posso contribuir |
+| :--- | :--- |
+| **💼 Oportunidades Full Stack** | Desenvolvimento ponta a ponta com TypeScript, JavaScript, React, Node.js, PostgreSQL e Docker, com foco em performance e código limpo. |
+| **🤖 Soluções & Automação com IA** | Integração de IA em produtos digitais, criação de workflows inteligentes e engenharia assistida por IA para ganho real de escala e produtividade. |
+| **🚀 Parcerias Técnicas & Projetos** | Arquitetura e desenvolvimento de MVPs, sistemas sob demanda, APIs escaláveis e modernização de aplicações legadas. |
 
-OS:
- <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" />
- <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
- <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
- <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
+> 📩 **Aberto a oportunidades, projetos estratégicos e parcerias técnicas.** Fique à vontade para chamar no [LinkedIn](https://www.linkedin.com/in/jadsoncerqueira/) ou enviar um e-mail para [jadsoncerqueira97@gmail.com](mailto:jadsoncerqueira97@gmail.com).
+
+---
+
+## 🚀 Projetos Públicos em Destaque
+
+| Projeto | Descrição & Impacto Técnico | Stack Principal |
+| :--- | :--- | :--- |
+| [**🏥 Sistema TUSS**](https://github.com/jadsoncerqueira/sistema-tuss) | Motor de busca Full Stack de alta performance sobre **1,44 milhão de registros da ANS**, com otimização de queries via PostgreSQL Full-Text Search, índices GIN/Trigram, CTEs, arquitetura MVC e testes de carga sob concorrência. | `Node.js` `Express` `PostgreSQL 16` `React 18` `Tailwind v4` `Nginx` `Docker` |
+| [**🔥 Fogo do Doom**](https://github.com/jadsoncerqueira/fogo-dom) | Recriação do algoritmo clássico de fogo do Doom (1993) em JavaScript puro com Canvas API, explorando estruturas de dados e renderização gráfica em tempo real. | `JavaScript` `HTML5 Canvas` `CSS3` |
+| [**📊 YouTube Insights**](https://github.com/jadsoncerqueira/youtube-insights) | Ferramenta em Python focada em extração, tratamento e análise de métricas de conteúdos do YouTube. | `Python` |
+| [**🍽️ API de Receitas**](https://github.com/jadsoncerqueira/projeto-api-de-receitas) | API REST estruturada em arquitetura MVC com boas práticas de status HTTP e organização em camadas. | `C#` `ASP.NET` `MVC` |
+| [**⚔️ Trybesmith API**](https://github.com/jadsoncerqueira/project-trybesmith) | API REST em TypeScript seguindo arquitetura MSC (Model, Service, Controller) e Programação Orientada a Objetos. | `TypeScript` `Node.js` `Express` `MySQL` |
+| [**🎬 Flixbase**](https://github.com/jadsoncerqueira/flixbase) | Aplicação web de catálogo de filmes com cache inteligente de requisições e consumo da API do TMDb. | `React` `Vite` `React Query` `JavaScript` |
+
+*(Além dos repositórios públicos acima, mantenho projetos privados em produção nas áreas de saúde suplementar, finanças médicas e inspeção industrial — fico à disposição para apresentar estudos de arquitetura em entrevistas ou conversas de parceria.)*
+
+---
+
+## 🛠️ Stack & Tecnologias
+
+### 🤖 Inteligência Artificial & Produtividade
+![AI Engineering](https://img.shields.io/badge/AI--Driven_Development-6E40C9?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![LLM Integration](https://img.shields.io/badge/LLMs_%26_AI_Agents-10A37F?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Automation](https://img.shields.io/badge/Workflow_Automation-FF6F00?style=for-the-badge&logo=probot&logoColor=white)
+
+### 💻 Linguagens
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### 🎨 Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![React Query](https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### ⚙️ Backend & Bancos de Dados
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### 🐳 Infraestrutura, DevOps & Ferramentas
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+## 📈 Estatísticas no GitHub
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jadsoncerqueira&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" alt="GitHub Stats de Jadson Cerqueira" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jadsoncerqueira&layout=compact&theme=transparent&hide_border=true" alt="Principais Linguagens de Jadson Cerqueira" />
+</div>
+
+---
+
+<div align="center">
+
+### 💬 Vamos construir algo incrível juntos?
+
+Se você é **recrutador(a)**, **founder** ou busca um **parceiro técnico** para projetos web e soluções com IA, entre em contato:
+
+[![Fale no LinkedIn](https://img.shields.io/badge/Conectar_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jadsoncerqueira/)
+[![Enviar E-mail](https://img.shields.io/badge/jadsoncerqueira97%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jadsoncerqueira97@gmail.com)
+
+</div>
