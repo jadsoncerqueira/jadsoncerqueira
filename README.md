@@ -32,7 +32,7 @@ Tenho experiência prática desenvolvendo sistemas críticos voltados a problema
 
 | Frente | Como posso contribuir |
 | :--- | :--- |
-| **💼 Oportunidades Full Stack** | Desenvolvimento ponta a ponta com TypeScript, JavaScript, React, Node.js, PostgreSQL e Docker, com foco em performance e código limpo. |
+| **💼 Oportunidades Full Stack** | Desenvolvimento ponta a ponta com TypeScript, JavaScript, React, Next.js, Node.js, PostgreSQL e Docker, com foco em performance e código limpo. |
 | **🤖 Soluções & Automação com IA** | Integração de IA em produtos digitais, criação de workflows inteligentes e engenharia assistida por IA para ganho real de escala e produtividade. |
 | **🚀 Parcerias Técnicas & Projetos** | Arquitetura e desenvolvimento de MVPs, sistemas sob demanda, APIs escaláveis e modernização de aplicações legadas. |
 
@@ -42,14 +42,16 @@ Tenho experiência prática desenvolvendo sistemas críticos voltados a problema
 
 ## 🚀 Projetos Públicos em Destaque
 
-| Projeto | Descrição & Impacto Técnico | Stack Principal |
-| :--- | :--- | :--- |
-| [**🏥 Sistema TUSS**](https://github.com/jadsoncerqueira/sistema-tuss) | Motor de busca Full Stack de alta performance sobre **1,44 milhão de registros da ANS**, com otimização de queries via PostgreSQL Full-Text Search, índices GIN/Trigram, CTEs, arquitetura MVC e testes de carga sob concorrência. | `Node.js` `Express` `PostgreSQL 16` `React 18` `Tailwind v4` `Nginx` `Docker` |
-| [**🔥 Fogo do Doom**](https://github.com/jadsoncerqueira/fogo-dom) | Recriação do algoritmo clássico de fogo do Doom (1993) em JavaScript puro com Canvas API, explorando estruturas de dados e renderização gráfica em tempo real. | `JavaScript` `HTML5 Canvas` `CSS3` |
-| [**📊 YouTube Insights**](https://github.com/jadsoncerqueira/youtube-insights) | Ferramenta em Python focada em extração, tratamento e análise de métricas de conteúdos do YouTube. | `Python` |
-| [**🍽️ API de Receitas**](https://github.com/jadsoncerqueira/projeto-api-de-receitas) | API REST estruturada em arquitetura MVC com boas práticas de status HTTP e organização em camadas. | `C#` `ASP.NET` `MVC` |
-| [**⚔️ Trybesmith API**](https://github.com/jadsoncerqueira/project-trybesmith) | API REST em TypeScript seguindo arquitetura MSC (Model, Service, Controller) e Programação Orientada a Objetos. | `TypeScript` `Node.js` `Express` `MySQL` |
-| [**🎬 Flixbase**](https://github.com/jadsoncerqueira/flixbase) | Aplicação web de catálogo de filmes com cache inteligente de requisições e consumo da API do TMDb. | `React` `Vite` `React Query` `JavaScript` |
+Projetos públicos desenvolvidos com participação direta, documentação atualizada e build/deploy verificados:
+
+| Projeto | Descrição & Impacto Técnico | Stack Principal | Demonstração |
+| :--- | :--- | :--- | :---: |
+| [**🏥 Sistema TUSS**](https://github.com/jadsoncerqueira/sistema-tuss) | Motor de busca Full Stack de alta performance sobre **1,44 milhão de registros da ANS**, com otimização de queries via PostgreSQL Full-Text Search, índices GIN/Trigram, CTEs, arquitetura MVC e testes de carga sob concorrência. | `Node.js` `Express` `PostgreSQL 16` `React 18` `Tailwind v4` `Nginx` `Docker` | Local (Docker) |
+| [**🍀 Resultados Loterias Caixa**](https://github.com/jadsoncerqueira/loteria) | Plataforma em Next.js (App Router) para consulta em tempo real dos sorteios oficiais das 10 principais modalidades das Loterias Caixa, com rotas dinâmicas, metadados SEO e geração automática de sitemap. | `Next.js 14` `React 18` `Material UI` `Styled Components` `SWR` `Vercel` | [Acessar](https://loterias-caixa-resultado.vercel.app) |
+| [**📱 QR Code Generator**](https://github.com/jadsoncerqueira/qr-code) | Gerador de QR Codes de alta resolução (`1080px`) para textos/URLs, links personalizados do WhatsApp com DDI internacional e cobranças **Pix (BR Code estático)** com validação de chaves CPF, CNPJ, e-mail e telefone. | `React 18` `HTML5 Canvas` `qrcode` `pix-utils` | [Acessar](https://jadsoncerqueira.github.io/qr-code/) |
+| [**🎬 FlixBase**](https://github.com/jadsoncerqueira/flixbase) | Catálogo interativo de filmes consumindo a API oficial do TMDb, com vitrines por categoria, busca por título, paginação, cache assíncrono e Skeleton Loading. | `React 18` `Vite` `React Query` `Material UI` `React Router` | [Acessar](https://flixbase.onrender.com/) |
+| [**🔥 Fogo do Doom**](https://github.com/jadsoncerqueira/fogo-dom) | Recriação do algoritmo clássico de fogo do Doom (1993) em JavaScript puro com Canvas API, explorando estruturas de dados, propagação de pixels e renderização gráfica em tempo real. | `JavaScript` `HTML5 Canvas` `CSS3` | [Acessar](https://jadsoncerqueira.github.io/fogo-dom/) |
+| [**🔐 Decodificador de Texto**](https://github.com/jadsoncerqueira/decodificador-de-texto) | Aplicação web sem dependências externas para criptografar, descriptografar e copiar mensagens diretamente no navegador. | `HTML5` `CSS3` `JavaScript` | [Acessar](https://jadsoncerqueira.github.io/decodificador-de-texto/) |
 
 *(Além dos repositórios públicos acima, mantenho projetos privados em produção nas áreas de saúde suplementar, finanças médicas e inspeção industrial. Fico à disposição para apresentar estudos de arquitetura em entrevistas ou conversas de parceria.)*
 
@@ -71,9 +73,10 @@ Tenho experiência prática desenvolvendo sistemas críticos voltados a problema
 
 ### 🎨 Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
 ![React Query](https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
