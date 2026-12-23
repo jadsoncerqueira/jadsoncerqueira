@@ -4,7 +4,7 @@
 
 ### Desenvolvedor Full Stack • Especialista em Desenvolvimento com IA • Estudante de Engenharia de Software
 
-Construo sistemas web escaláveis, APIs de alta performance e soluções impulsionadas por **Inteligência Artificial** — combinando fundamentos sólidos de Engenharia de Software com produtividade moderna para transformar problemas complexos em software pronto para produção.
+Construo sistemas web escaláveis, APIs de alta performance e soluções com **Inteligência Artificial**, combinando fundamentos sólidos de Engenharia de Software com produtividade moderna para transformar problemas complexos em software pronto para produção.
 
 <br/>
 
@@ -18,13 +18,13 @@ Construo sistemas web escaláveis, APIs de alta performance e soluções impulsi
 
 ## 👨‍💻 Sobre Mim
 
-Sou **estudante de Engenharia de Software**, **Desenvolvedor Full Stack** e **especialista em desenvolvimento com Inteligência Artificial**. Atuo no desenho e construção de aplicações completas — do banco de dados e arquitetura de APIs até interfaces modernas e deploy em produção com Docker e Nginx.
+Sou **estudante de Engenharia de Software**, **Desenvolvedor Full Stack** e **especialista em desenvolvimento com Inteligência Artificial**. Atuo no desenho e construção de aplicações completas, do banco de dados e arquitetura de APIs até interfaces modernas e deploy em produção com Docker e Nginx.
 
 Tenho experiência prática desenvolvendo sistemas críticos voltados a problemas reais de negócio, incluindo:
 
 - 🏥 **HealthTech & Saúde Suplementar:** motores de busca de alta performance sobre bases regulatórias com mais de **1,44 milhão de registros (TUSS/ANS)**, sistemas de faturamento hospitalar e plataformas de gestão financeira médica.
 - 🏭 **Sistemas Corporativos & Indústria:** aplicações web para inspeção industrial, gestão operacional e automação de processos.
-- 🤖 **Engenharia Assistida por IA (AI-Driven Development):** domínio de fluxos com agentes de IA, integração de LLMs/APIs de IA e automação inteligente — acelerando entregas sem abrir mão de arquitetura limpa, segurança, testes e manutenibilidade.
+- 🤖 **Engenharia Assistida por IA (AI-Driven Development):** domínio de fluxos com agentes de IA, integração de LLMs/APIs de IA e automação inteligente, acelerando entregas sem abrir mão de arquitetura limpa, segurança, testes e manutenibilidade.
 
 ---
 
@@ -51,7 +51,7 @@ Tenho experiência prática desenvolvendo sistemas críticos voltados a problema
 | [**⚔️ Trybesmith API**](https://github.com/jadsoncerqueira/project-trybesmith) | API REST em TypeScript seguindo arquitetura MSC (Model, Service, Controller) e Programação Orientada a Objetos. | `TypeScript` `Node.js` `Express` `MySQL` |
 | [**🎬 Flixbase**](https://github.com/jadsoncerqueira/flixbase) | Aplicação web de catálogo de filmes com cache inteligente de requisições e consumo da API do TMDb. | `React` `Vite` `React Query` `JavaScript` |
 
-*(Além dos repositórios públicos acima, mantenho projetos privados em produção nas áreas de saúde suplementar, finanças médicas e inspeção industrial — fico à disposição para apresentar estudos de arquitetura em entrevistas ou conversas de parceria.)*
+*(Além dos repositórios públicos acima, mantenho projetos privados em produção nas áreas de saúde suplementar, finanças médicas e inspeção industrial. Fico à disposição para apresentar estudos de arquitetura em entrevistas ou conversas de parceria.)*
 
 ---
 
